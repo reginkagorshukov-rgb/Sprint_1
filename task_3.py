@@ -10,7 +10,7 @@ world_champions[2022]='Аргентна'
 
 for champions in world_champions.keys():
     print(str(champions) + '-' + world_champions[champions])
-#print(world_champions)
+
 country = 'Италия'
 if country in world_champions.values():
     print('Италия cтановилась чемпионом мира по футболу в 21 веке!') 
